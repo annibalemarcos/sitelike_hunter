@@ -1,0 +1,33 @@
+# Configurações e backups locais
+/config.json
+/config.backup.json
+/config.invalid.json
+/config.antes_do_restore.json
+
+# Perfil Chromium (pode conter cookies e estado de navegação)
+/perfil_navegador/
+
+# Resultados e listas locais de domínios
+/projetos/
+/todos_links/
+/seeds/
+
+# Cópia antiga do programa
+/main-bp.py
+
+# Python e ambientes locais
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editor e sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

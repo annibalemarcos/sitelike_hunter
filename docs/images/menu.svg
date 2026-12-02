@@ -1,0 +1,412 @@
+<svg class="rich-terminal" viewBox="0 0 994 684.4" xmlns="http://www.w3.org/2000/svg">
+    <!-- Generated with Rich https://www.textualize.io -->
+    <style>
+
+    @font-face {
+        font-family: "Fira Code";
+        src: local("FiraCode-Regular"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff2/FiraCode-Regular.woff2") format("woff2"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff/FiraCode-Regular.woff") format("woff");
+        font-style: normal;
+        font-weight: 400;
+    }
+    @font-face {
+        font-family: "Fira Code";
+        src: local("FiraCode-Bold"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff2/FiraCode-Bold.woff2") format("woff2"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff/FiraCode-Bold.woff") format("woff");
+        font-style: bold;
+        font-weight: 700;
+    }
+
+    .menu-matrix {
+        font-family: Fira Code, monospace;
+        font-size: 20px;
+        line-height: 24.4px;
+        font-variant-east-asian: full-width;
+    }
+
+    .menu-title {
+        font-size: 18px;
+        font-weight: bold;
+        font-family: arial;
+    }
+
+    .menu-r1 { fill: #a78bfa }
+.menu-r2 { fill: #c5c8c6 }
+.menu-r3 { fill: #334155 }
+.menu-r4 { fill: #64748b }
+.menu-r5 { fill: #f472b6 }
+.menu-r6 { fill: #f172b8 }
+.menu-r7 { fill: #ee73ba }
+.menu-r8 { fill: #ec74bc }
+.menu-r9 { fill: #e975bf }
+.menu-r10 { fill: #e676c1 }
+.menu-r11 { fill: #e477c3 }
+.menu-r12 { fill: #e177c6 }
+.menu-r13 { fill: #df78c8 }
+.menu-r14 { fill: #dc79ca }
+.menu-r15 { fill: #d97acd }
+.menu-r16 { fill: #d77bcf }
+.menu-r17 { fill: #d47cd1 }
+.menu-r18 { fill: #d27dd3 }
+.menu-r19 { fill: #cf7dd6 }
+.menu-r20 { fill: #cc7ed8 }
+.menu-r21 { fill: #ca7fda }
+.menu-r22 { fill: #c780dd }
+.menu-r23 { fill: #c581df }
+.menu-r24 { fill: #c282e1 }
+.menu-r25 { fill: #bf82e4 }
+.menu-r26 { fill: #bd83e6 }
+.menu-r27 { fill: #ba84e8 }
+.menu-r28 { fill: #b785eb }
+.menu-r29 { fill: #b586ed }
+.menu-r30 { fill: #b287ef }
+.menu-r31 { fill: #b088f1 }
+.menu-r32 { fill: #ad88f4 }
+.menu-r33 { fill: #aa89f6 }
+.menu-r34 { fill: #a88af8 }
+.menu-r35 { fill: #a48cf9 }
+.menu-r36 { fill: #a08ef9 }
+.menu-r37 { fill: #9b91f8 }
+.menu-r38 { fill: #9793f8 }
+.menu-r39 { fill: #9295f8 }
+.menu-r40 { fill: #8e98f7 }
+.menu-r41 { fill: #899af7 }
+.menu-r42 { fill: #859df6 }
+.menu-r43 { fill: #809ff6 }
+.menu-r44 { fill: #7ca2f6 }
+.menu-r45 { fill: #77a4f5 }
+.menu-r46 { fill: #73a7f5 }
+.menu-r47 { fill: #6ea9f4 }
+.menu-r48 { fill: #6aabf4 }
+.menu-r49 { fill: #65aef4 }
+.menu-r50 { fill: #61b0f3 }
+.menu-r51 { fill: #5cb3f3 }
+.menu-r52 { fill: #58b5f2 }
+.menu-r53 { fill: #53b8f2 }
+.menu-r54 { fill: #4fbaf2 }
+.menu-r55 { fill: #4abdf1 }
+.menu-r56 { fill: #46bff1 }
+.menu-r57 { fill: #41c1f0 }
+.menu-r58 { fill: #3dc4f0 }
+.menu-r59 { fill: #38c6f0 }
+.menu-r60 { fill: #34c9ef }
+.menu-r61 { fill: #2fcbef }
+.menu-r62 { fill: #2bceee }
+.menu-r63 { fill: #26d0ee }
+.menu-r64 { fill: #22d3ee }
+.menu-r65 { fill: #f472b6;font-weight: bold }
+.menu-r66 { fill: #f172b8;font-weight: bold }
+.menu-r67 { fill: #ef73ba;font-weight: bold }
+.menu-r68 { fill: #ec74bc;font-weight: bold }
+.menu-r69 { fill: #ea75be;font-weight: bold }
+.menu-r70 { fill: #e775c0;font-weight: bold }
+.menu-r71 { fill: #e576c2;font-weight: bold }
+.menu-r72 { fill: #e377c4;font-weight: bold }
+.menu-r73 { fill: #e078c7;font-weight: bold }
+.menu-r74 { fill: #de79c9;font-weight: bold }
+.menu-r75 { fill: #db79cb;font-weight: bold }
+.menu-r76 { fill: #d97acd;font-weight: bold }
+.menu-r77 { fill: #d67bcf;font-weight: bold }
+.menu-r78 { fill: #d47cd1;font-weight: bold }
+.menu-r79 { fill: #d27dd3;font-weight: bold }
+.menu-r80 { fill: #cf7dd6;font-weight: bold }
+.menu-r81 { fill: #cd7ed8;font-weight: bold }
+.menu-r82 { fill: #ca7fda;font-weight: bold }
+.menu-r83 { fill: #c880dc;font-weight: bold }
+.menu-r84 { fill: #c580de;font-weight: bold }
+.menu-r85 { fill: #c381e0;font-weight: bold }
+.menu-r86 { fill: #c182e2;font-weight: bold }
+.menu-r87 { fill: #be83e5;font-weight: bold }
+.menu-r88 { fill: #bc84e7;font-weight: bold }
+.menu-r89 { fill: #b984e9;font-weight: bold }
+.menu-r90 { fill: #b785eb;font-weight: bold }
+.menu-r91 { fill: #b486ed;font-weight: bold }
+.menu-r92 { fill: #b287ef;font-weight: bold }
+.menu-r93 { fill: #b088f1;font-weight: bold }
+.menu-r94 { fill: #ad88f4;font-weight: bold }
+.menu-r95 { fill: #ab89f6;font-weight: bold }
+.menu-r96 { fill: #a88af8;font-weight: bold }
+.menu-r97 { fill: #a68bf9;font-weight: bold }
+.menu-r98 { fill: #a18df9;font-weight: bold }
+.menu-r99 { fill: #9d90f9;font-weight: bold }
+.menu-r100 { fill: #9992f8;font-weight: bold }
+.menu-r101 { fill: #9594f8;font-weight: bold }
+.menu-r102 { fill: #9196f8;font-weight: bold }
+.menu-r103 { fill: #8c99f7;font-weight: bold }
+.menu-r104 { fill: #889bf7;font-weight: bold }
+.menu-r105 { fill: #849df6;font-weight: bold }
+.menu-r106 { fill: #809ff6;font-weight: bold }
+.menu-r107 { fill: #7ca2f6;font-weight: bold }
+.menu-r108 { fill: #77a4f5;font-weight: bold }
+.menu-r109 { fill: #73a6f5;font-weight: bold }
+.menu-r110 { fill: #6fa9f5;font-weight: bold }
+.menu-r111 { fill: #6babf4;font-weight: bold }
+.menu-r112 { fill: #67adf4;font-weight: bold }
+.menu-r113 { fill: #63aff3;font-weight: bold }
+.menu-r114 { fill: #5eb2f3;font-weight: bold }
+.menu-r115 { fill: #5ab4f3;font-weight: bold }
+.menu-r116 { fill: #56b6f2;font-weight: bold }
+.menu-r117 { fill: #52b8f2;font-weight: bold }
+.menu-r118 { fill: #4ebbf1;font-weight: bold }
+.menu-r119 { fill: #49bdf1;font-weight: bold }
+.menu-r120 { fill: #e875c0;font-weight: bold }
+.menu-r121 { fill: #e078c6;font-weight: bold }
+.menu-r122 { fill: #d77bcf;font-weight: bold }
+.menu-r123 { fill: #d27cd3;font-weight: bold }
+.menu-r124 { fill: #cf7dd5;font-weight: bold }
+.menu-r125 { fill: #cb7fda;font-weight: bold }
+.menu-r126 { fill: #c680de;font-weight: bold }
+.menu-r127 { fill: #be83e4;font-weight: bold }
+.menu-r128 { fill: #ba84e9;font-weight: bold }
+.menu-r129 { fill: #b586ed;font-weight: bold }
+.menu-r130 { fill: #b087f1;font-weight: bold }
+.menu-r131 { fill: #ad88f3;font-weight: bold }
+.menu-r132 { fill: #a98af8;font-weight: bold }
+.menu-r133 { fill: #a28df9;font-weight: bold }
+.menu-r134 { fill: #9e8ff9;font-weight: bold }
+.menu-r135 { fill: #8d98f7;font-weight: bold }
+.menu-r136 { fill: #899bf7;font-weight: bold }
+.menu-r137 { fill: #7ca1f6;font-weight: bold }
+.menu-r138 { fill: #78a4f5;font-weight: bold }
+.menu-r139 { fill: #74a6f5;font-weight: bold }
+.menu-r140 { fill: #6fa8f5;font-weight: bold }
+.menu-r141 { fill: #5fb1f3;font-weight: bold }
+.menu-r142 { fill: #5bb4f3;font-weight: bold }
+.menu-r143 { fill: #4ebaf2;font-weight: bold }
+.menu-r144 { fill: #4abdf1;font-weight: bold }
+.menu-r145 { fill: #46bff1;font-weight: bold }
+.menu-r146 { fill: #41c1f0;font-weight: bold }
+.menu-r147 { fill: #e178c6;font-weight: bold }
+.menu-r148 { fill: #de78c8;font-weight: bold }
+.menu-r149 { fill: #dc79cb;font-weight: bold }
+.menu-r150 { fill: #d07dd5;font-weight: bold }
+.menu-r151 { fill: #cd7ed7;font-weight: bold }
+.menu-r152 { fill: #cb7fd9;font-weight: bold }
+.menu-r153 { fill: #bf83e4;font-weight: bold }
+.menu-r154 { fill: #bc83e6;font-weight: bold }
+.menu-r155 { fill: #ba84e8;font-weight: bold }
+.menu-r156 { fill: #b387ef;font-weight: bold }
+.menu-r157 { fill: #ae88f3;font-weight: bold }
+.menu-r158 { fill: #ab89f5;font-weight: bold }
+.menu-r159 { fill: #a98af7;font-weight: bold }
+.menu-r160 { fill: #9a91f8;font-weight: bold }
+.menu-r161 { fill: #9694f8;font-weight: bold }
+.menu-r162 { fill: #899af7;font-weight: bold }
+.menu-r163 { fill: #859df6;font-weight: bold }
+.menu-r164 { fill: #819ff6;font-weight: bold }
+.menu-r165 { fill: #70a8f5;font-weight: bold }
+.menu-r166 { fill: #6caaf4;font-weight: bold }
+.menu-r167 { fill: #5bb3f3;font-weight: bold }
+.menu-r168 { fill: #57b6f2;font-weight: bold }
+.menu-r169 { fill: #53b8f2;font-weight: bold }
+.menu-r170 { fill: #4abcf1;font-weight: bold }
+.menu-r171 { fill: #42c1f0;font-weight: bold }
+.menu-r172 { fill: #e676c2;font-weight: bold }
+.menu-r173 { fill: #dc79ca;font-weight: bold }
+.menu-r174 { fill: #da7acc;font-weight: bold }
+.menu-r175 { fill: #d57cd1;font-weight: bold }
+.menu-r176 { fill: #c97fdb;font-weight: bold }
+.menu-r177 { fill: #c481e0;font-weight: bold }
+.menu-r178 { fill: #b885ea;font-weight: bold }
+.menu-r179 { fill: #a78af9;font-weight: bold }
+.menu-r180 { fill: #a38df9;font-weight: bold }
+.menu-r181 { fill: #9693f8;font-weight: bold }
+.menu-r182 { fill: #9296f8;font-weight: bold }
+.menu-r183 { fill: #8e98f7;font-weight: bold }
+.menu-r184 { fill: #7da1f6;font-weight: bold }
+.menu-r185 { fill: #79a3f5;font-weight: bold }
+.menu-r186 { fill: #68acf4;font-weight: bold }
+.menu-r187 { fill: #64aff3;font-weight: bold }
+.menu-r188 { fill: #60b1f3;font-weight: bold }
+.menu-r189 { fill: #57b5f2;font-weight: bold }
+.menu-r190 { fill: #4fbaf2;font-weight: bold }
+.menu-r191 { fill: #4bbcf1;font-weight: bold }
+.menu-r192 { fill: #3ec3f0;font-weight: bold }
+.menu-r193 { fill: #3ac5f0;font-weight: bold }
+.menu-r194 { fill: #df78c8;font-weight: bold }
+.menu-r195 { fill: #d77bce;font-weight: bold }
+.menu-r196 { fill: #d57bd1;font-weight: bold }
+.menu-r197 { fill: #ce7ed7;font-weight: bold }
+.menu-r198 { fill: #c680dd;font-weight: bold }
+.menu-r199 { fill: #c282e2;font-weight: bold }
+.menu-r200 { fill: #bd83e6;font-weight: bold }
+.menu-r201 { fill: #b586ec;font-weight: bold }
+.menu-r202 { fill: #b386ee;font-weight: bold }
+.menu-r203 { fill: #b187f1;font-weight: bold }
+.menu-r204 { fill: #ac89f5;font-weight: bold }
+.menu-r205 { fill: #a38cf9;font-weight: bold }
+.menu-r206 { fill: #9f8ff9;font-weight: bold }
+.menu-r207 { fill: #9b91f8;font-weight: bold }
+.menu-r208 { fill: #8a9af7;font-weight: bold }
+.menu-r209 { fill: #869cf7;font-weight: bold }
+.menu-r210 { fill: #75a5f5;font-weight: bold }
+.menu-r211 { fill: #71a8f5;font-weight: bold }
+.menu-r212 { fill: #64aef4;font-weight: bold }
+.menu-r213 { fill: #5cb3f3;font-weight: bold }
+.menu-r214 { fill: #58b5f2;font-weight: bold }
+.menu-r215 { fill: #47bef1;font-weight: bold }
+.menu-r216 { fill: #43c1f0;font-weight: bold }
+.menu-r217 { fill: #36c7ef;font-weight: bold }
+.menu-r218 { fill: #32caef;font-weight: bold }
+.menu-r219 { fill: #2eccef;font-weight: bold }
+.menu-r220 { fill: #29ceee;font-weight: bold }
+.menu-r221 { fill: #d87bce;font-weight: bold }
+.menu-r222 { fill: #d57bd0;font-weight: bold }
+.menu-r223 { fill: #d37cd2;font-weight: bold }
+.menu-r224 { fill: #c780dd;font-weight: bold }
+.menu-r225 { fill: #c481df;font-weight: bold }
+.menu-r226 { fill: #c282e1;font-weight: bold }
+.menu-r227 { fill: #bf82e4;font-weight: bold }
+.menu-r228 { fill: #b686ec;font-weight: bold }
+.menu-r229 { fill: #b187f0;font-weight: bold }
+.menu-r230 { fill: #9793f8;font-weight: bold }
+.menu-r231 { fill: #9395f8;font-weight: bold }
+.menu-r232 { fill: #829ef6;font-weight: bold }
+.menu-r233 { fill: #7ea1f6;font-weight: bold }
+.menu-r234 { fill: #71a7f5;font-weight: bold }
+.menu-r235 { fill: #6daaf4;font-weight: bold }
+.menu-r236 { fill: #69acf4;font-weight: bold }
+.menu-r237 { fill: #54b7f2;font-weight: bold }
+.menu-r238 { fill: #50baf2;font-weight: bold }
+.menu-r239 { fill: #43c0f1;font-weight: bold }
+.menu-r240 { fill: #3fc3f0;font-weight: bold }
+.menu-r241 { fill: #3bc5f0;font-weight: bold }
+.menu-r242 { fill: #32c9ef;font-weight: bold }
+.menu-r243 { fill: #2aceee;font-weight: bold }
+.menu-r244 { fill: #26d0ee;font-weight: bold }
+.menu-r245 { fill: #22d3ee;font-weight: bold }
+.menu-r246 { fill: #e477c3;font-weight: bold }
+.menu-r247 { fill: #c581de;font-weight: bold }
+.menu-r248 { fill: #a78bfa;font-weight: bold }
+.menu-r249 { fill: #7fa0f6;font-weight: bold }
+.menu-r250 { fill: #64aff4;font-weight: bold }
+.menu-r251 { fill: #3cc4f0;font-weight: bold }
+.menu-r252 { fill: #2fcbef;font-weight: bold }
+.menu-r253 { fill: #0f172a;font-weight: bold }
+.menu-r254 { fill: #34d399;font-weight: bold }
+.menu-r255 { fill: #e2e8f0 }
+    </style>
+
+    <defs>
+    <clipPath id="menu-clip-terminal">
+      <rect x="0" y="0" width="975.0" height="633.4" />
+    </clipPath>
+    <clipPath id="menu-line-0">
+    <rect x="0" y="1.5" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="menu-line-1">
+    <rect x="0" y="25.9" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="menu-line-2">
+    <rect x="0" y="50.3" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="menu-line-3">
+    <rect x="0" y="74.7" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="menu-line-4">
+    <rect x="0" y="99.1" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="menu-line-5">
+    <rect x="0" y="123.5" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="menu-line-6">
+    <rect x="0" y="147.9" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="menu-line-7">
+    <rect x="0" y="172.3" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="menu-line-8">
+    <rect x="0" y="196.7" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="menu-line-9">
+    <rect x="0" y="221.1" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="menu-line-10">
+    <rect x="0" y="245.5" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="menu-line-11">
+    <rect x="0" y="269.9" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="menu-line-12">
+    <rect x="0" y="294.3" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="menu-line-13">
+    <rect x="0" y="318.7" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="menu-line-14">
+    <rect x="0" y="343.1" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="menu-line-15">
+    <rect x="0" y="367.5" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="menu-line-16">
+    <rect x="0" y="391.9" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="menu-line-17">
+    <rect x="0" y="416.3" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="menu-line-18">
+    <rect x="0" y="440.7" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="menu-line-19">
+    <rect x="0" y="465.1" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="menu-line-20">
+    <rect x="0" y="489.5" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="menu-line-21">
+    <rect x="0" y="513.9" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="menu-line-22">
+    <rect x="0" y="538.3" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="menu-line-23">
+    <rect x="0" y="562.7" width="976" height="24.65"/>
+            </clipPath>
+<clipPath id="menu-line-24">
+    <rect x="0" y="587.1" width="976" height="24.65"/>
+            </clipPath>
+    </defs>
+
+    <rect fill="#292929" stroke="rgba(255,255,255,0.35)" stroke-width="1" x="1" y="1" width="992" height="682.4" rx="8"/><text class="menu-title" fill="#c5c8c6" text-anchor="middle" x="496" y="27">Menu</text>
+            <g transform="translate(26,22)">
+            <circle cx="0" cy="0" r="7" fill="#ff5f57"/>
+            <circle cx="22" cy="0" r="7" fill="#febc2e"/>
+            <circle cx="44" cy="0" r="7" fill="#28c840"/>
+            </g>
+        
+    <g transform="translate(9, 41)" clip-path="url(#menu-clip-terminal)">
+    <rect fill="#22d3ee" x="231.8" y="318.7" width="122" height="24.65" shape-rendering="crispEdges"/><rect fill="#f472b6" x="366" y="318.7" width="183" height="24.65" shape-rendering="crispEdges"/><rect fill="#a78bfa" x="561.2" y="318.7" width="183" height="24.65" shape-rendering="crispEdges"/><rect fill="#22d3ee" x="36.6" y="489.5" width="97.6" height="24.65" shape-rendering="crispEdges"/><rect fill="#f472b6" x="36.6" y="513.9" width="97.6" height="24.65" shape-rendering="crispEdges"/><rect fill="#34d399" x="36.6" y="538.3" width="97.6" height="24.65" shape-rendering="crispEdges"/><rect fill="#fbbf24" x="36.6" y="587.1" width="97.6" height="24.65" shape-rendering="crispEdges"/>
+    <g class="menu-matrix">
+    <text class="menu-r1" x="0" y="20" textLength="976" clip-path="url(#menu-line-0)">╔══════════════════════════════════════════════════════════════════════════════╗</text><text class="menu-r2" x="976" y="20" textLength="12.2" clip-path="url(#menu-line-0)">
+</text><text class="menu-r1" x="0" y="44.4" textLength="12.2" clip-path="url(#menu-line-1)">║</text><text class="menu-r1" x="963.8" y="44.4" textLength="12.2" clip-path="url(#menu-line-1)">║</text><text class="menu-r2" x="976" y="44.4" textLength="12.2" clip-path="url(#menu-line-1)">
+</text><text class="menu-r1" x="0" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">║</text><text class="menu-r3" x="85.4" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">░</text><text class="menu-r4" x="97.6" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">▒</text><text class="menu-r5" x="109.8" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">▓</text><text class="menu-r5" x="122" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r6" x="134.2" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r7" x="146.4" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r8" x="158.6" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r9" x="170.8" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r10" x="183" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r11" x="195.2" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r12" x="207.4" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r13" x="219.6" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r14" x="231.8" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r15" x="244" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r16" x="256.2" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r17" x="268.4" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r18" x="280.6" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r19" x="292.8" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r20" x="305" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r21" x="317.2" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r22" x="329.4" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r23" x="341.6" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r24" x="353.8" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r25" x="366" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r26" x="378.2" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r27" x="390.4" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r28" x="402.6" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r29" x="414.8" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r30" x="427" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r31" x="439.2" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r32" x="451.4" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r33" x="463.6" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r34" x="475.8" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r35" x="488" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r36" x="500.2" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r37" x="512.4" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r38" x="524.6" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r39" x="536.8" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r40" x="549" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r41" x="561.2" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r42" x="573.4" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r43" x="585.6" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r44" x="597.8" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r45" x="610" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r46" x="622.2" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r47" x="634.4" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r48" x="646.6" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r49" x="658.8" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r50" x="671" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r51" x="683.2" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r52" x="695.4" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r53" x="707.6" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r54" x="719.8" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r55" x="732" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r56" x="744.2" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r57" x="756.4" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r58" x="768.6" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r59" x="780.8" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r60" x="793" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r61" x="805.2" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r62" x="817.4" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r63" x="829.6" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r64" x="841.8" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">━</text><text class="menu-r64" x="854" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">▓</text><text class="menu-r4" x="866.2" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">▒</text><text class="menu-r3" x="878.4" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">░</text><text class="menu-r1" x="963.8" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">║</text><text class="menu-r2" x="976" y="68.8" textLength="12.2" clip-path="url(#menu-line-2)">
+</text><text class="menu-r1" x="0" y="93.2" textLength="12.2" clip-path="url(#menu-line-3)">║</text><text class="menu-r1" x="963.8" y="93.2" textLength="12.2" clip-path="url(#menu-line-3)">║</text><text class="menu-r2" x="976" y="93.2" textLength="12.2" clip-path="url(#menu-line-3)">
+</text><text class="menu-r1" x="0" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">║</text><text class="menu-r65" x="146.4" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r66" x="158.6" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r67" x="170.8" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r68" x="183" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r69" x="195.2" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r70" x="207.4" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r71" x="219.6" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r72" x="231.8" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">╗</text><text class="menu-r73" x="244" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r74" x="256.2" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r75" x="268.4" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">╗</text><text class="menu-r76" x="280.6" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r77" x="292.8" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r78" x="305" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r79" x="317.2" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r80" x="329.4" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r81" x="341.6" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r82" x="353.8" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r83" x="366" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r84" x="378.2" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">╗</text><text class="menu-r85" x="390.4" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r86" x="402.6" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r87" x="414.8" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r88" x="427" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r89" x="439.2" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r90" x="451.4" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r91" x="463.6" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r92" x="475.8" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">╗</text><text class="menu-r93" x="488" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r94" x="500.2" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r95" x="512.4" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">╗</text><text class="menu-r101" x="585.6" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r102" x="597.8" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r103" x="610" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">╗</text><text class="menu-r104" x="622.2" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r105" x="634.4" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r106" x="646.6" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">╗</text><text class="menu-r109" x="683.2" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r110" x="695.4" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r111" x="707.6" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">╗</text><text class="menu-r112" x="719.8" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r113" x="732" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r114" x="744.2" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r115" x="756.4" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r116" x="768.6" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r117" x="780.8" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r118" x="793" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">█</text><text class="menu-r119" x="805.2" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">╗</text><text class="menu-r1" x="963.8" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">║</text><text class="menu-r2" x="976" y="117.6" textLength="12.2" clip-path="url(#menu-line-4)">
+</text><text class="menu-r1" x="0" y="142" textLength="12.2" clip-path="url(#menu-line-5)">║</text><text class="menu-r67" x="146.4" y="142" textLength="12.2" clip-path="url(#menu-line-5)">█</text><text class="menu-r68" x="158.6" y="142" textLength="12.2" clip-path="url(#menu-line-5)">█</text><text class="menu-r69" x="170.8" y="142" textLength="12.2" clip-path="url(#menu-line-5)">╔</text><text class="menu-r120" x="183" y="142" textLength="12.2" clip-path="url(#menu-line-5)">═</text><text class="menu-r71" x="195.2" y="142" textLength="12.2" clip-path="url(#menu-line-5)">═</text><text class="menu-r72" x="207.4" y="142" textLength="12.2" clip-path="url(#menu-line-5)">═</text><text class="menu-r121" x="219.6" y="142" textLength="12.2" clip-path="url(#menu-line-5)">═</text><text class="menu-r74" x="231.8" y="142" textLength="12.2" clip-path="url(#menu-line-5)">╝</text><text class="menu-r75" x="244" y="142" textLength="12.2" clip-path="url(#menu-line-5)">█</text><text class="menu-r76" x="256.2" y="142" textLength="12.2" clip-path="url(#menu-line-5)">█</text><text class="menu-r122" x="268.4" y="142" textLength="12.2" clip-path="url(#menu-line-5)">║</text><text class="menu-r78" x="280.6" y="142" textLength="12.2" clip-path="url(#menu-line-5)">╚</text><text class="menu-r123" x="292.8" y="142" textLength="12.2" clip-path="url(#menu-line-5)">═</text><text class="menu-r124" x="305" y="142" textLength="12.2" clip-path="url(#menu-line-5)">═</text><text class="menu-r81" x="317.2" y="142" textLength="12.2" clip-path="url(#menu-line-5)">█</text><text class="menu-r125" x="329.4" y="142" textLength="12.2" clip-path="url(#menu-line-5)">█</text><text class="menu-r83" x="341.6" y="142" textLength="12.2" clip-path="url(#menu-line-5)">╔</text><text class="menu-r126" x="353.8" y="142" textLength="12.2" clip-path="url(#menu-line-5)">═</text><text class="menu-r85" x="366" y="142" textLength="12.2" clip-path="url(#menu-line-5)">═</text><text class="menu-r86" x="378.2" y="142" textLength="12.2" clip-path="url(#menu-line-5)">╝</text><text class="menu-r127" x="390.4" y="142" textLength="12.2" clip-path="url(#menu-line-5)">█</text><text class="menu-r88" x="402.6" y="142" textLength="12.2" clip-path="url(#menu-line-5)">█</text><text class="menu-r128" x="414.8" y="142" textLength="12.2" clip-path="url(#menu-line-5)">╔</text><text class="menu-r90" x="427" y="142" textLength="12.2" clip-path="url(#menu-line-5)">═</text><text class="menu-r129" x="439.2" y="142" textLength="12.2" clip-path="url(#menu-line-5)">═</text><text class="menu-r92" x="451.4" y="142" textLength="12.2" clip-path="url(#menu-line-5)">═</text><text class="menu-r130" x="463.6" y="142" textLength="12.2" clip-path="url(#menu-line-5)">═</text><text class="menu-r131" x="475.8" y="142" textLength="12.2" clip-path="url(#menu-line-5)">╝</text><text class="menu-r95" x="488" y="142" textLength="12.2" clip-path="url(#menu-line-5)">█</text><text class="menu-r132" x="500.2" y="142" textLength="12.2" clip-path="url(#menu-line-5)">█</text><text class="menu-r97" x="512.4" y="142" textLength="12.2" clip-path="url(#menu-line-5)">║</text><text class="menu-r135" x="585.6" y="142" textLength="12.2" clip-path="url(#menu-line-5)">█</text><text class="menu-r136" x="597.8" y="142" textLength="12.2" clip-path="url(#menu-line-5)">█</text><text class="menu-r105" x="610" y="142" textLength="12.2" clip-path="url(#menu-line-5)">║</text><text class="menu-r106" x="622.2" y="142" textLength="12.2" clip-path="url(#menu-line-5)">█</text><text class="menu-r137" x="634.4" y="142" textLength="12.2" clip-path="url(#menu-line-5)">█</text><text class="menu-r138" x="646.6" y="142" textLength="12.2" clip-path="url(#menu-line-5)">║</text><text class="menu-r140" x="671" y="142" textLength="12.2" clip-path="url(#menu-line-5)">█</text><text class="menu-r111" x="683.2" y="142" textLength="12.2" clip-path="url(#menu-line-5)">█</text><text class="menu-r112" x="695.4" y="142" textLength="12.2" clip-path="url(#menu-line-5)">╔</text><text class="menu-r113" x="707.6" y="142" textLength="12.2" clip-path="url(#menu-line-5)">╝</text><text class="menu-r141" x="719.8" y="142" textLength="12.2" clip-path="url(#menu-line-5)">█</text><text class="menu-r142" x="732" y="142" textLength="12.2" clip-path="url(#menu-line-5)">█</text><text class="menu-r116" x="744.2" y="142" textLength="12.2" clip-path="url(#menu-line-5)">╔</text><text class="menu-r117" x="756.4" y="142" textLength="12.2" clip-path="url(#menu-line-5)">═</text><text class="menu-r143" x="768.6" y="142" textLength="12.2" clip-path="url(#menu-line-5)">═</text><text class="menu-r144" x="780.8" y="142" textLength="12.2" clip-path="url(#menu-line-5)">═</text><text class="menu-r145" x="793" y="142" textLength="12.2" clip-path="url(#menu-line-5)">═</text><text class="menu-r146" x="805.2" y="142" textLength="12.2" clip-path="url(#menu-line-5)">╝</text><text class="menu-r1" x="963.8" y="142" textLength="12.2" clip-path="url(#menu-line-5)">║</text><text class="menu-r2" x="976" y="142" textLength="12.2" clip-path="url(#menu-line-5)">
+</text><text class="menu-r1" x="0" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">║</text><text class="menu-r69" x="158.6" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">█</text><text class="menu-r120" x="170.8" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">█</text><text class="menu-r71" x="183" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">█</text><text class="menu-r72" x="195.2" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">█</text><text class="menu-r147" x="207.4" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">█</text><text class="menu-r148" x="219.6" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">█</text><text class="menu-r149" x="231.8" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">█</text><text class="menu-r76" x="244" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">╗</text><text class="menu-r122" x="256.2" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">█</text><text class="menu-r78" x="268.4" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">█</text><text class="menu-r123" x="280.6" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">║</text><text class="menu-r83" x="329.4" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">█</text><text class="menu-r126" x="341.6" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">█</text><text class="menu-r85" x="353.8" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">║</text><text class="menu-r155" x="402.6" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">█</text><text class="menu-r90" x="414.8" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">█</text><text class="menu-r129" x="427" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">█</text><text class="menu-r156" x="439.2" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">█</text><text class="menu-r130" x="451.4" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">█</text><text class="menu-r157" x="463.6" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">╗</text><text class="menu-r97" x="500.2" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">█</text><text class="menu-r133" x="512.4" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">█</text><text class="menu-r134" x="524.6" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">║</text><text class="menu-r163" x="597.8" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">█</text><text class="menu-r164" x="610" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">█</text><text class="menu-r137" x="622.2" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">║</text><text class="menu-r138" x="634.4" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">█</text><text class="menu-r139" x="646.6" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">█</text><text class="menu-r165" x="658.8" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">█</text><text class="menu-r166" x="671" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">█</text><text class="menu-r112" x="683.2" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">█</text><text class="menu-r113" x="695.4" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">╔</text><text class="menu-r141" x="707.6" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">╝</text><text class="menu-r168" x="732" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">█</text><text class="menu-r169" x="744.2" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">█</text><text class="menu-r143" x="756.4" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">█</text><text class="menu-r170" x="768.6" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">█</text><text class="menu-r145" x="780.8" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">█</text><text class="menu-r171" x="793" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">╗</text><text class="menu-r1" x="963.8" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">║</text><text class="menu-r2" x="976" y="166.4" textLength="12.2" clip-path="url(#menu-line-6)">
+</text><text class="menu-r1" x="0" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">║</text><text class="menu-r172" x="158.6" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">╚</text><text class="menu-r72" x="170.8" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">═</text><text class="menu-r147" x="183" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">═</text><text class="menu-r148" x="195.2" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">═</text><text class="menu-r173" x="207.4" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">═</text><text class="menu-r174" x="219.6" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">█</text><text class="menu-r122" x="231.8" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">█</text><text class="menu-r175" x="244" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">║</text><text class="menu-r123" x="256.2" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">█</text><text class="menu-r150" x="268.4" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">█</text><text class="menu-r151" x="280.6" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">║</text><text class="menu-r177" x="329.4" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">█</text><text class="menu-r86" x="341.6" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">█</text><text class="menu-r153" x="353.8" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">║</text><text class="menu-r129" x="402.6" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">█</text><text class="menu-r156" x="414.8" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">█</text><text class="menu-r130" x="427" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">╔</text><text class="menu-r157" x="439.2" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">═</text><text class="menu-r158" x="451.4" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">═</text><text class="menu-r159" x="463.6" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">╝</text><text class="menu-r134" x="500.2" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">█</text><text class="menu-r160" x="512.4" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">█</text><text class="menu-r181" x="524.6" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">║</text><text class="menu-r184" x="597.8" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">█</text><text class="menu-r185" x="610" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">█</text><text class="menu-r139" x="622.2" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">║</text><text class="menu-r165" x="634.4" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">█</text><text class="menu-r166" x="646.6" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">█</text><text class="menu-r186" x="658.8" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">╔</text><text class="menu-r187" x="671" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">═</text><text class="menu-r188" x="683.2" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">█</text><text class="menu-r167" x="695.4" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">█</text><text class="menu-r189" x="707.6" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">╗</text><text class="menu-r190" x="732" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">█</text><text class="menu-r191" x="744.2" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">█</text><text class="menu-r145" x="756.4" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">╔</text><text class="menu-r171" x="768.6" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">═</text><text class="menu-r192" x="780.8" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">═</text><text class="menu-r193" x="793" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">╝</text><text class="menu-r1" x="963.8" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">║</text><text class="menu-r2" x="976" y="190.8" textLength="12.2" clip-path="url(#menu-line-7)">
+</text><text class="menu-r1" x="0" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">║</text><text class="menu-r147" x="146.4" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r194" x="158.6" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r173" x="170.8" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r174" x="183" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r195" x="195.2" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r196" x="207.4" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r123" x="219.6" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r150" x="231.8" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">║</text><text class="menu-r197" x="244" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r152" x="256.2" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r176" x="268.4" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">║</text><text class="menu-r153" x="317.2" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r200" x="329.4" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r155" x="341.6" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">║</text><text class="menu-r203" x="390.4" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r157" x="402.6" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r204" x="414.8" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r159" x="427" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r179" x="439.2" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r205" x="451.4" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r206" x="463.6" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r207" x="475.8" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">╗</text><text class="menu-r181" x="488" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r182" x="500.2" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r183" x="512.4" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r208" x="524.6" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r209" x="536.8" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r164" x="549" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r184" x="561.2" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r185" x="573.4" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">╗</text><text class="menu-r210" x="585.6" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r211" x="597.8" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r166" x="610" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">║</text><text class="menu-r186" x="622.2" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r212" x="634.4" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r188" x="646.6" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">║</text><text class="menu-r169" x="683.2" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r190" x="695.4" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r191" x="707.6" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">╗</text><text class="menu-r215" x="719.8" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r216" x="732" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r192" x="744.2" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r193" x="756.4" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r217" x="768.6" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r218" x="780.8" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r219" x="793" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">█</text><text class="menu-r220" x="805.2" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">╗</text><text class="menu-r1" x="963.8" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">║</text><text class="menu-r2" x="976" y="215.2" textLength="12.2" clip-path="url(#menu-line-8)">
+</text><text class="menu-r1" x="0" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">║</text><text class="menu-r173" x="146.4" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">╚</text><text class="menu-r174" x="158.6" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">═</text><text class="menu-r221" x="170.8" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">═</text><text class="menu-r222" x="183" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">═</text><text class="menu-r223" x="195.2" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">═</text><text class="menu-r150" x="207.4" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">═</text><text class="menu-r197" x="219.6" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">═</text><text class="menu-r152" x="231.8" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">╝</text><text class="menu-r176" x="244" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">╚</text><text class="menu-r224" x="256.2" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">═</text><text class="menu-r225" x="268.4" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">╝</text><text class="menu-r155" x="317.2" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">╚</text><text class="menu-r178" x="329.4" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">═</text><text class="menu-r228" x="341.6" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">╝</text><text class="menu-r204" x="390.4" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">╚</text><text class="menu-r159" x="402.6" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">═</text><text class="menu-r179" x="414.8" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">═</text><text class="menu-r205" x="427" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">═</text><text class="menu-r206" x="439.2" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">═</text><text class="menu-r207" x="451.4" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">═</text><text class="menu-r230" x="463.6" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">═</text><text class="menu-r231" x="475.8" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">╝</text><text class="menu-r183" x="488" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">╚</text><text class="menu-r208" x="500.2" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">═</text><text class="menu-r209" x="512.4" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">═</text><text class="menu-r232" x="524.6" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">═</text><text class="menu-r233" x="536.8" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">═</text><text class="menu-r185" x="549" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">═</text><text class="menu-r210" x="561.2" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">═</text><text class="menu-r234" x="573.4" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">╝</text><text class="menu-r235" x="585.6" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">╚</text><text class="menu-r236" x="597.8" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">═</text><text class="menu-r212" x="610" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">╝</text><text class="menu-r188" x="622.2" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">╚</text><text class="menu-r213" x="634.4" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">═</text><text class="menu-r214" x="646.6" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">╝</text><text class="menu-r191" x="683.2" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">╚</text><text class="menu-r215" x="695.4" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">═</text><text class="menu-r239" x="707.6" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">╝</text><text class="menu-r240" x="719.8" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">╚</text><text class="menu-r241" x="732" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">═</text><text class="menu-r217" x="744.2" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">═</text><text class="menu-r242" x="756.4" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">═</text><text class="menu-r219" x="768.6" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">═</text><text class="menu-r243" x="780.8" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">═</text><text class="menu-r244" x="793" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">═</text><text class="menu-r245" x="805.2" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">╝</text><text class="menu-r1" x="963.8" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">║</text><text class="menu-r2" x="976" y="239.6" textLength="12.2" clip-path="url(#menu-line-9)">
+</text><text class="menu-r1" x="0" y="264" textLength="12.2" clip-path="url(#menu-line-10)">║</text><text class="menu-r1" x="963.8" y="264" textLength="12.2" clip-path="url(#menu-line-10)">║</text><text class="menu-r2" x="976" y="264" textLength="12.2" clip-path="url(#menu-line-10)">
+</text><text class="menu-r1" x="0" y="288.4" textLength="12.2" clip-path="url(#menu-line-11)">║</text><text class="menu-r5" x="292.8" y="288.4" textLength="61" clip-path="url(#menu-line-11)">━━━&#160;&#160;</text><text class="menu-r65" x="353.8" y="288.4" textLength="12.2" clip-path="url(#menu-line-11)">L</text><text class="menu-r246" x="378.2" y="288.4" textLength="12.2" clip-path="url(#menu-line-11)">I</text><text class="menu-r175" x="402.6" y="288.4" textLength="12.2" clip-path="url(#menu-line-11)">N</text><text class="menu-r247" x="427" y="288.4" textLength="12.2" clip-path="url(#menu-line-11)">K</text><text class="menu-r248" x="475.8" y="288.4" textLength="12.2" clip-path="url(#menu-line-11)">H</text><text class="menu-r103" x="500.2" y="288.4" textLength="12.2" clip-path="url(#menu-line-11)">U</text><text class="menu-r234" x="524.6" y="288.4" textLength="12.2" clip-path="url(#menu-line-11)">N</text><text class="menu-r168" x="549" y="288.4" textLength="12.2" clip-path="url(#menu-line-11)">T</text><text class="menu-r251" x="573.4" y="288.4" textLength="12.2" clip-path="url(#menu-line-11)">E</text><text class="menu-r245" x="597.8" y="288.4" textLength="12.2" clip-path="url(#menu-line-11)">R</text><text class="menu-r64" x="610" y="288.4" textLength="61" clip-path="url(#menu-line-11)">&#160;&#160;━━━</text><text class="menu-r1" x="963.8" y="288.4" textLength="12.2" clip-path="url(#menu-line-11)">║</text><text class="menu-r2" x="976" y="288.4" textLength="12.2" clip-path="url(#menu-line-11)">
+</text><text class="menu-r1" x="0" y="312.8" textLength="12.2" clip-path="url(#menu-line-12)">║</text><text class="menu-r1" x="963.8" y="312.8" textLength="12.2" clip-path="url(#menu-line-12)">║</text><text class="menu-r2" x="976" y="312.8" textLength="12.2" clip-path="url(#menu-line-12)">
+</text><text class="menu-r1" x="0" y="337.2" textLength="12.2" clip-path="url(#menu-line-13)">║</text><text class="menu-r253" x="231.8" y="337.2" textLength="122" clip-path="url(#menu-line-13)">&#160;SITELIKE&#160;</text><text class="menu-r253" x="366" y="337.2" textLength="183" clip-path="url(#menu-line-13)">&#160;ALTERNATIVETO&#160;</text><text class="menu-r253" x="561.2" y="337.2" textLength="183" clip-path="url(#menu-line-13)">&#160;MODO&#160;PROMÍSCUO</text><text class="menu-r1" x="963.8" y="337.2" textLength="12.2" clip-path="url(#menu-line-13)">║</text><text class="menu-r2" x="976" y="337.2" textLength="12.2" clip-path="url(#menu-line-13)">
+</text><text class="menu-r1" x="0" y="361.6" textLength="12.2" clip-path="url(#menu-line-14)">║</text><text class="menu-r1" x="963.8" y="361.6" textLength="12.2" clip-path="url(#menu-line-14)">║</text><text class="menu-r2" x="976" y="361.6" textLength="12.2" clip-path="url(#menu-line-14)">
+</text><text class="menu-r1" x="0" y="386" textLength="12.2" clip-path="url(#menu-line-15)">║</text><text class="menu-r254" x="146.4" y="386" textLength="24.4" clip-path="url(#menu-line-15)">●&#160;</text><text class="menu-r254" x="170.8" y="386" textLength="73.2" clip-path="url(#menu-line-15)">ONLINE</text><text class="menu-r4" x="244" y="386" textLength="61" clip-path="url(#menu-line-15)">&#160;&#160;·&#160;&#160;</text><text class="menu-r4" x="305" y="386" textLength="195.2" clip-path="url(#menu-line-15)">02/12/2026&#160;12:06</text><text class="menu-r4" x="500.2" y="386" textLength="61" clip-path="url(#menu-line-15)">&#160;&#160;·&#160;&#160;</text><text class="menu-r4" x="561.2" y="386" textLength="256.2" clip-path="url(#menu-line-15)">Chromium&#160;+&#160;Playwright</text><text class="menu-r1" x="963.8" y="386" textLength="12.2" clip-path="url(#menu-line-15)">║</text><text class="menu-r2" x="976" y="386" textLength="12.2" clip-path="url(#menu-line-15)">
+</text><text class="menu-r1" x="0" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">║</text><text class="menu-r3" x="85.4" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">░</text><text class="menu-r4" x="97.6" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">▒</text><text class="menu-r5" x="109.8" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">▓</text><text class="menu-r5" x="122" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r6" x="134.2" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r7" x="146.4" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r8" x="158.6" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r9" x="170.8" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r10" x="183" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r11" x="195.2" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r12" x="207.4" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r13" x="219.6" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r14" x="231.8" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r15" x="244" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r16" x="256.2" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r17" x="268.4" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r18" x="280.6" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r19" x="292.8" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r20" x="305" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r21" x="317.2" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r22" x="329.4" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r23" x="341.6" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r24" x="353.8" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r25" x="366" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r26" x="378.2" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r27" x="390.4" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r28" x="402.6" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r29" x="414.8" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r30" x="427" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r31" x="439.2" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r32" x="451.4" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r33" x="463.6" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r34" x="475.8" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r35" x="488" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r36" x="500.2" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r37" x="512.4" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r38" x="524.6" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r39" x="536.8" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r40" x="549" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r41" x="561.2" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r42" x="573.4" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r43" x="585.6" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r44" x="597.8" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r45" x="610" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r46" x="622.2" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r47" x="634.4" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r48" x="646.6" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r49" x="658.8" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r50" x="671" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r51" x="683.2" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r52" x="695.4" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r53" x="707.6" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r54" x="719.8" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r55" x="732" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r56" x="744.2" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r57" x="756.4" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r58" x="768.6" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r59" x="780.8" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r60" x="793" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r61" x="805.2" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r62" x="817.4" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r63" x="829.6" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r64" x="841.8" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">━</text><text class="menu-r64" x="854" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">▓</text><text class="menu-r4" x="866.2" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">▒</text><text class="menu-r3" x="878.4" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">░</text><text class="menu-r1" x="963.8" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">║</text><text class="menu-r2" x="976" y="410.4" textLength="12.2" clip-path="url(#menu-line-16)">
+</text><text class="menu-r1" x="0" y="434.8" textLength="12.2" clip-path="url(#menu-line-17)">║</text><text class="menu-r1" x="963.8" y="434.8" textLength="12.2" clip-path="url(#menu-line-17)">║</text><text class="menu-r2" x="976" y="434.8" textLength="12.2" clip-path="url(#menu-line-17)">
+</text><text class="menu-r1" x="0" y="459.2" textLength="976" clip-path="url(#menu-line-18)">╚══════════════════════════════════════════════════════════════════════════════╝</text><text class="menu-r2" x="976" y="459.2" textLength="12.2" clip-path="url(#menu-line-18)">
+</text><text class="menu-r1" x="0" y="483.6" textLength="24.4" clip-path="url(#menu-line-19)">╭─</text><text class="menu-r65" x="24.4" y="483.6" textLength="244" clip-path="url(#menu-line-19)">&#160;&#160;SELECIONE&#160;O&#160;MODO&#160;&#160;</text><text class="menu-r1" x="268.4" y="483.6" textLength="683.2" clip-path="url(#menu-line-19)">────────────────────────────────────────────────────────</text><text class="menu-r1" x="951.6" y="483.6" textLength="24.4" clip-path="url(#menu-line-19)">─╮</text><text class="menu-r2" x="976" y="483.6" textLength="12.2" clip-path="url(#menu-line-19)">
+</text><text class="menu-r1" x="0" y="508" textLength="12.2" clip-path="url(#menu-line-20)">│</text><text class="menu-r253" x="36.6" y="508" textLength="97.6" clip-path="url(#menu-line-20)">&#160;1&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="menu-r255" x="158.6" y="508" textLength="780.8" clip-path="url(#menu-line-20)">Buscar&#160;um&#160;domínio&#160;no&#160;SiteLike&#160;+&#160;AlternativeTo&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="menu-r1" x="963.8" y="508" textLength="12.2" clip-path="url(#menu-line-20)">│</text><text class="menu-r2" x="976" y="508" textLength="12.2" clip-path="url(#menu-line-20)">
+</text><text class="menu-r1" x="0" y="532.4" textLength="12.2" clip-path="url(#menu-line-21)">│</text><text class="menu-r253" x="36.6" y="532.4" textLength="97.6" clip-path="url(#menu-line-21)">&#160;2&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="menu-r255" x="158.6" y="532.4" textLength="780.8" clip-path="url(#menu-line-21)">Lote&#160;colado:&#160;SiteLike&#160;+&#160;AlternativeTo&#160;+&#160;relatórios&#160;consolidados&#160;</text><text class="menu-r1" x="963.8" y="532.4" textLength="12.2" clip-path="url(#menu-line-21)">│</text><text class="menu-r2" x="976" y="532.4" textLength="12.2" clip-path="url(#menu-line-21)">
+</text><text class="menu-r1" x="0" y="556.8" textLength="12.2" clip-path="url(#menu-line-22)">│</text><text class="menu-r253" x="36.6" y="556.8" textLength="97.6" clip-path="url(#menu-line-22)">&#160;3&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="menu-r255" x="158.6" y="556.8" textLength="780.8" clip-path="url(#menu-line-22)">Lote&#160;de&#160;arquivo&#160;.txt:&#160;SiteLike&#160;+&#160;AlternativeTo&#160;+&#160;relatórios&#160;&#160;&#160;&#160;&#160;</text><text class="menu-r1" x="963.8" y="556.8" textLength="12.2" clip-path="url(#menu-line-22)">│</text><text class="menu-r2" x="976" y="556.8" textLength="12.2" clip-path="url(#menu-line-22)">
+</text><text class="menu-r1" x="0" y="581.2" textLength="12.2" clip-path="url(#menu-line-23)">│</text><text class="menu-r255" x="158.6" y="581.2" textLength="780.8" clip-path="url(#menu-line-23)">consolidados&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="menu-r1" x="963.8" y="581.2" textLength="12.2" clip-path="url(#menu-line-23)">│</text><text class="menu-r2" x="976" y="581.2" textLength="12.2" clip-path="url(#menu-line-23)">
+</text><text class="menu-r1" x="0" y="605.6" textLength="12.2" clip-path="url(#menu-line-24)">│</text><text class="menu-r253" x="36.6" y="605.6" textLength="97.6" clip-path="url(#menu-line-24)">&#160;4&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="menu-r255" x="158.6" y="605.6" textLength="780.8" clip-path="url(#menu-line-24)">Configurações&#160;(opções,&#160;parâmetros&#160;avançados&#160;e&#160;backup)&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="menu-r1" x="963.8" y="605.6" textLength="12.2" clip-path="url(#menu-line-24)">│</text><text class="menu-r2" x="976" y="605.6" textLength="12.2" clip-path="url(#menu-line-24)">
+</text><text class="menu-r1" x="0" y="630" textLength="976" clip-path="url(#menu-line-25)">╰──────────────────────────────────────────────────────────────────────────────╯</text><text class="menu-r2" x="976" y="630" textLength="12.2" clip-path="url(#menu-line-25)">
+</text>
+    </g>
+    </g>
+</svg>
